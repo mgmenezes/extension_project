@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "PageGuard — Sensitive Data Detector",
+  "version": "1.0.0",
+  "description": "Detecta e destaca possíveis dados sensíveis (PII) na página ativa. Dados permanecem locais.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_title": "PageGuard"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
